@@ -201,7 +201,8 @@ library redshift_verifier_unified_addition_component {
         gate_params.modulus = params.modulus;
         gate_params.theta_acc = 1;
         gate_params.theta = transcript.get_field_challenge(tr_state, params.modulus);
-        gate_params.selector_evaluation = lpc_verifier.get_z_i_from_proof_be(
+        gate_params.selector_evaluations_ptrs = new uint256[](1);
+        gate_params.selector_evaluations_ptrs[0] = lpc_verifier.get_z_i_ptr_from_proof_be(
             blob,
             proof_map.eval_proof_selector_offset + basic_marshalling.LENGTH_OCTETS,
             0
