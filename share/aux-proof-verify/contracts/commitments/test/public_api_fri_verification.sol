@@ -52,7 +52,7 @@ contract TestFriVerifier {
         m_params.V = V;
     }
 
-    // TODO: optimize - not to copy params from storage to memory
+    // TODO: optimize - do not copy params from storage to memory
     function verify(
         bytes calldata raw_proof,
         bytes calldata init_transcript_blob
