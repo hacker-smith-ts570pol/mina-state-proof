@@ -1518,7 +1518,7 @@ function createExportWrapper(name, fixedasm) {
   };
 }
 
-var wasmBinaryFile = 'state-proof-gen.wasm';
+var wasmBinaryFile = 'aux-proof-gen.wasm';
 if (!isDataURI(wasmBinaryFile)) {
   wasmBinaryFile = locateFile(wasmBinaryFile);
 }
@@ -4792,7 +4792,7 @@ var asm = createWasm();
 var ___wasm_call_ctors = Module["___wasm_call_ctors"] = createExportWrapper("__wasm_call_ctors");
 
 /** @type {function(...*):?} */
-var _example = Module["_example"] = createExportWrapper("example");
+var _proof_gen = Module["_proof_gen"] = createExportWrapper("proof_gen");
 
 /** @type {function(...*):?} */
 var _main = Module["_main"] = createExportWrapper("main");
