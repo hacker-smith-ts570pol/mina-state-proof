@@ -1,10 +1,10 @@
-from test import base_path, do_placeholder_verification_test_via_transact_simple
+from placeholder_verification import base_path, do_placeholder_verification_test_via_transact_simple
 
 test_contract_name = 'MinaStateProof'
-test_contract_path = 'mina-state-proof/share/evm-state/contracts/state_proof/mina_state_proof.sol'
+test_contract_path = '../contracts/state-proof/mina_state_proof.sol'
 
 linked_proofs_libs_names = []
-linked_unified_addition_libs_names = [
+linked_mina_state_libs_names = [
     "mina_scalar_gate0",
     "mina_scalar_gate1",
     "mina_scalar_gate2",
@@ -147,4 +147,4 @@ def init_test1():
 
 if __name__ == '__main__':
     do_placeholder_verification_test_via_transact_simple(test_contract_name, test_contract_path,
-                                                         linked_unified_addition_libs_names, init_test1)
+                                                         linked_mina_state_libs_names, init_test1)
